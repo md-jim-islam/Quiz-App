@@ -1,0 +1,122 @@
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('./Poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('./Poppins-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Poppins;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(35deg,#FF06C0,#0689FF);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+.Quize-card{
+    margin: auto;
+    width: 80%;
+    background: #fff;
+    padding: 55px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(191, 191, 191, 0.4) inset;
+}
+.Quize-title{
+    text-align: center;
+    margin-bottom: 13px;
+    line-height: 1.6;
+}
+.Quize-question{
+    margin-bottom: 13px;
+    font-size: 20px;
+    margin-left: 13px;
+}
+.Quize-body{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+}
+.ans{
+    padding: 20px 20px;
+    border-radius: 20px;
+    background: transparent;
+    transition: 0.5s;
+    font-size: 17px;
+    border: 2px solid #099;
+}
+.ans.wrong{
+    background: #B80000;
+    border: 2px solid transparent;
+    color: #fff;
+    font-weight: 1000;
+}
+.ans.currect{
+    background: #44FF00;
+    border: 2px solid transparent;
+    color: #000;
+    font-weight: 1000;
+}
+
+.anshover{
+    background: #004848;
+    border: 2px solid transparent;
+    color: #fff;
+}
+.Quize-bottom-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+.Quize-bottom-info p{
+    scale: 1.1;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px 20px;
+}
+.next-btn{
+    padding: 10px 20px;
+    border-radius: 50pc;
+    background: transparent;
+    border: 2px solid #E0A500;
+    transition: 0.4s;
+}
+.next-btn:not(:disabled):hover{
+    background: #E0A500;
+    border: 2px solid transparent;
+}
+.ans.disabled{
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+@media (max-width: 768px) {
+   .Quize-card{
+       width: 99%;
+       padding: 10px;
+   }
+   .Quize-title{
+       font-size: 12px;
+   }
+  .Quize-question{
+      font-size: 12px;
+  }
+ .ans{
+     padding: 10px 5px;
+     border-radius: 6px;
+     font-size: 12px;
+}
+
+}
